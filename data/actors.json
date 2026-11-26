@@ -1,0 +1,247 @@
+[
+  {
+    "id": "actor-1",
+    "name": "PIEBÎEM",
+    "position": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x005",
+    "detail": "Mobilisation contre les projets et leur raccordement ; patrimoine, biodiversité et concertation.",
+    "scope": "projet",
+    "date": "2026-11-23"
+  },
+  {
+    "id": "actor-2",
+    "name": "Les Gardiens du Large",
+    "position": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x072",
+    "detail": "Opposition au parc Bretagne Sud ; enjeux paysagers et environnementaux.",
+    "scope": "projet",
+    "date": "2022-09-07"
+  },
+  {
+    "id": "actor-3",
+    "name": "FNE Bretagne",
+    "position": "Opposition au raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x004",
+    "detail": "Avis défavorable au raccordement rapporté par PIEBÎEM ; ne signifie pas opposition à tout éolien.",
+    "scope": "projet",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "actor-4",
+    "name": "Bretagne Vivante",
+    "position": "Opposition au raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x004",
+    "detail": "Avis défavorable au raccordement rapporté par PIEBÎEM ; ne signifie pas opposition à tout éolien.",
+    "scope": "projet",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "actor-5",
+    "name": "Eau et Rivières de Bretagne",
+    "position": "Opposition au raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x004",
+    "detail": "Avis défavorable au raccordement rapporté par PIEBÎEM ; ne signifie pas opposition à tout éolien.",
+    "scope": "projet",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "actor-6",
+    "name": "UMIVEM",
+    "position": "Opposition au raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x004",
+    "detail": "Avis défavorable au raccordement rapporté par PIEBÎEM ; ne signifie pas opposition à tout éolien.",
+    "scope": "projet",
+    "date": "2026-11-25"
+  },
+  {
+    "id": "actor-7",
+    "name": "Sites & Monuments",
+    "position": "Opposition au raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x015",
+    "detail": "Contribution critique liée au patrimoine mégalithique.",
+    "scope": "projet",
+    "date": "2026-10-20"
+  },
+  {
+    "id": "actor-8",
+    "name": "Jimmy Pahun",
+    "position": "Demande de modification",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "x018",
+    "detail": "Défend l’alternative de tracé le long du Tire-Bouchon ; pas de qualification d’opposition générale.",
+    "scope": "projet",
+    "date": "2026-10-16"
+  },
+  {
+    "id": "actor-9",
+    "name": "Conseil départemental du Morbihan",
+    "position": "Critique",
+    "projects": [
+      "bs1"
+    ],
+    "source": "x067",
+    "detail": "Critique du manque de concertation en 2022 ; actualité de cette position à vérifier.",
+    "scope": "projet",
+    "date": "2022-09-29"
+  },
+  {
+    "id": "actor-10",
+    "name": "Pennavel",
+    "position": "Porteur",
+    "projects": [
+      "bs1"
+    ],
+    "source": "pen",
+    "detail": "Société de projet ; calendrier et actionnariat publiés par le porteur.",
+    "scope": "projet",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "actor-11",
+    "name": "RTE",
+    "position": "Maître d’ouvrage raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "source": "grid5",
+    "detail": "Raccordement mutualisé des deux parcs.",
+    "scope": "projet",
+    "date": "2026-11-26"
+  },
+  {
+    "id": "actor-12",
+    "name": "Mairie de Saint-Pierre-d’Oléron",
+    "position": "Demande de modification",
+    "projects": [
+      "ol1"
+    ],
+    "source": "x070",
+    "detail": "Recours gracieux historique en 2022 sur la pêche.",
+    "scope": "projet",
+    "date": "2022-09-14"
+  },
+  {
+    "id": "actor-13",
+    "name": "LPO",
+    "position": "Demande de modification",
+    "projects": [
+      "ol1"
+    ],
+    "source": "x070",
+    "detail": "Recours gracieux historique visant la localisation et les impacts sur les oiseaux.",
+    "scope": "projet",
+    "date": "2022-09-14"
+  },
+  {
+    "id": "actor-14",
+    "name": "ASPAS",
+    "position": "Demande de modification",
+    "projects": [
+      "ol1"
+    ],
+    "source": "x070",
+    "detail": "Recours gracieux historique visant la localisation et les impacts sur les oiseaux.",
+    "scope": "projet",
+    "date": "2022-09-14"
+  },
+  {
+    "id": "actor-15",
+    "name": "Société nationale de protection de la nature",
+    "position": "Demande de modification",
+    "projects": [
+      "ol1"
+    ],
+    "source": "x070",
+    "detail": "Recours gracieux historique visant la localisation et les impacts sur les oiseaux.",
+    "scope": "projet",
+    "date": "2022-09-14"
+  },
+  {
+    "id": "actor-16",
+    "name": "Pêcheurs oléronais cités",
+    "position": "Opposition",
+    "projects": [
+      "ol1"
+    ],
+    "source": "x086",
+    "detail": "Oppositions exprimées en 2021 ; ne représente pas tous les pêcheurs.",
+    "scope": "projet",
+    "date": "2021-09-29"
+  },
+  {
+    "id": "actor-17",
+    "name": "Fédération Environnement Durable (FED)",
+    "position": "Opposition",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "source": "x037",
+    "detail": "Demande la suspension du programme AO10.",
+    "scope": "programme",
+    "date": "2026-06-17"
+  },
+  {
+    "id": "actor-18",
+    "name": "EnBW (responsable citée)",
+    "position": "Alerte économique",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "source": "x023",
+    "detail": "Risque de non-attribution de lots flottants ; déclaration rapportée.",
+    "scope": "programme",
+    "date": "2026-10-08"
+  }
+]

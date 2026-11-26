@@ -1,0 +1,868 @@
+[
+  {
+    "id": "rte",
+    "title": "RTE – Énergies marines renouvelables",
+    "url": "https://www.rte-france.com/projets/savoir-faire/energies-marines-renouvelables",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "gov10",
+    "title": "État – lancement AO10, 12 juin 2026",
+    "url": "https://presse.economie.gouv.fr/le-gouvernement-annonce-la-publication-du-cahier-des-charges-de-lappel-doffres-n10-dit-ao10-pour-leolien-en-mer/",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "cre10",
+    "title": "CRE – dossier AO10 et calendrier",
+    "url": "https://www.cre.fr/documents/appels-doffres/appel-doffres-n1/2026-portant-sur-onze-projets-dinstallations-eoliennes-de-production-delectricite-en-mer-situes-au-large-de-la-normandie-au-large-de-la-bretagne-en-sud-atlantique-et-en-mer-mediterranee.html",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "grid10",
+    "title": "CRE – convention de raccordement AO10 (PPE3)",
+    "url": "https://www.cre.fr/actualites/toute-lactualite/la-cre-approuve-la-procedure-de-raccordement-au-reseau-de-rte-des-installations-de-production-eolienne-en-mer-du-groupe-des-projets-ppe3-de-lao-10.html",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "grid5",
+    "title": "RTE – raccordement Bretagne Sud",
+    "url": "https://www.rte-france.com/projets/nos-projets/projet-deoliennes-flottantes-au-sud-de-la-bretagne",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "pen",
+    "title": "Pennavel – calendrier du projet",
+    "url": "https://www.pennavel.bzh/projet/le-calendrier/",
+    "kind": "porteur",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "law5",
+    "title": "Légifrance – décision de désignation AO5",
+    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000049620991",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "cre24",
+    "title": "CRE – rapport annuel 2024",
+    "url": "https://www.cre.fr/fileadmin/Documents/Rapports_et_etudes/2025/CRE_RA2024.pdf",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "be24",
+    "title": "RTE – bilan électrique 2024",
+    "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2024/production",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "be25",
+    "title": "RTE – bilan électrique 2025",
+    "url": "https://analysesetdonnees.rte-france.com/bilan-electrique-2025/production",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "bp",
+    "title": "RTE – bilan prévisionnel 2025, production",
+    "url": "https://assets.rte-france.com/prod/public/2026-01/BP2025-chapitre-production.pdf",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "old",
+    "title": "RTE – perspectives investissements 2025",
+    "url": "https://assets.rte-france.com/prod/public/2025-03/2025-03-03-support-webinaire-perspectives-investissement-dans-le-reseau-edition-2025.pdf",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "oldmw",
+    "title": "RTE – bilan électrique 2022 (capacités historiques)",
+    "url": "https://assets.rte-france.com/analyse-et-donnees/2023-09/Bilan%20%C3%A9lectrique%202022%20rapport%20V4%20%281%29.pdf",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "oleron",
+    "title": "DREAL Nouvelle-Aquitaine – Oléron intégré à AO10",
+    "url": "https://www.nouvelle-aquitaine.developpement-durable.gouv.fr/le-projet-oleron-est-integre-a-l-appel-d-offres-a15579.html",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "bno",
+    "title": "DREAL Bretagne – fusion AO9 / AO10",
+    "url": "https://infolettre.developpement-durable.gouv.fr/dreal-bretagne/annee-2026/bulletin-d-information-no2-juin-2026/rubrique1168.html",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "fgl",
+    "title": "RTE – raccordement Fécamp Grand Large",
+    "url": "https://www.rte-france.com/projets/nos-projets/raccordement-parcs-eoliens-mer-fecamp-grand-large-1-2",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "cm1",
+    "title": "RTE – Centre Manche 1",
+    "url": "https://www.rte-france.com/projets/nos-projets/raccordement-parc-eolien-mer-centre-manche-1",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "cm2",
+    "title": "RTE – Centre Manche 2",
+    "url": "https://www.rte-france.com/projets/nos-projets/raccordement-parc-eolien-mer-centre-manche-2",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "dieppe",
+    "title": "RTE – Dieppe Le Tréport",
+    "url": "https://www.rte-france.com/projets/nos-projets/raccordement-du-parc-eolien-en-mer-de-dieppe-le-treport",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "geo",
+    "title": "GéoLittoral – données officielles de zonage AO10",
+    "url": "https://www.data.gouv.fr/datasets/eolien-zones-prioritaires-procedure-mise-concurrence-ao10-2",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "ppe",
+    "title": "Ministère – politique éolien en mer",
+    "url": "https://www.ecologie.gouv.fr/politiques-publiques/eolien-mer",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "aude",
+    "title": "Préfecture de l’Aude – éolien flottant",
+    "url": "https://www.aude.gouv.fr/Actions-de-l-Etat/Environnement-eau-foret-chasse-risques-naturels-technologiques/Plans-et-projets-d-amenagement-susceptibles-d-impacter-l-environnement/Eoliennes-flottantes/Eolien-flottant-en-mer",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "glc",
+    "title": "CRE – avis sur le cahier des charges AO10 (mai 2026)",
+    "url": "https://www.cre.fr/fileadmin/Documents/Deliberations/2026/260512_2026-95_Avis_CDC_AO10.pdf",
+    "kind": "institution",
+    "origin": "web",
+    "checked": "2026-11-26"
+  },
+  {
+    "id": "x002",
+    "title": "L’éolien flottant doit se coordonner pour accélérer son industrialisation",
+    "url": "https://lemarin.ouest-france.fr/energie/energies-marines/leolien-flottant-doit-se-coordonner-pour-accelerer-son-industrialisation-07848be8-e711-11f1-bd4e-6f30b8f49e21",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-26"
+  },
+  {
+    "id": "x003",
+    "title": "Les Gardiens du Large - Facebook Post",
+    "url": "https://www.facebook.com/gardiensdularge.org/posts/pfbid02Bv6MRcNh9tTyXN3Gw5TkjoFEWEHeKdpsFke14T4c4enKd99N5N9SgxtjJ7PgwVmsl",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-25"
+  },
+  {
+    "id": "x004",
+    "title": "Raccordement de la zone éolienne Bretagne sud : avis défavorable de FNE-Bretagne, Bretagne vivante, Eaux et rivières de Bretagne, UMIVEM",
+    "url": "https://piebiem.webnode.fr/l/raccordement-de-la-zone-eolienne-bretagne-sud-fne-brertagne-bretagne-vivante-eaux-et-rivieres-de-bretagne-umivem/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-25"
+  },
+  {
+    "id": "x005",
+    "title": "Assemblée Générale PIEBIEM 2026 : bilan d’une année de forte mobilisation",
+    "url": "https://piebiem.webnode.fr/l/assemblee-generale-piebiem-2026-bilan-d-une-annee-de-forte-mobilisation/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-23"
+  },
+  {
+    "id": "x006",
+    "title": "Le géant des énergies renouvelables BayWa r.e. réduit ses effectifs pour se maintenir à flot",
+    "url": "https://www.revolution-energetique.com/actus/le-geant-des-energies-renouvelables-baywa-r-e-reduit-ses-effectifs-pour-se-maintenir-a-flot/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-07"
+  },
+  {
+    "id": "x007",
+    "title": "Rapport AO10 n°2.pdf",
+    "url": "https://www.debatpublic.fr/sites/default/files/2026-11/2%C3%A8%20rapport%20interm%C3%A9diaire%20planification%20%C3%A9olien%20en%20mer%20-%20NAMO.pdf",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-05"
+  },
+  {
+    "id": "x008",
+    "title": "Jules Nyssen « recadre » David Lisnard sur la production électrique et le coût de l’éolien en mer",
+    "url": "https://www.energiesdelamer.eu/2026/11/02/jules-nyssen-recadre-david-lisnard-sur-la-production-electrique-et-industriel-de-leolien-en-mer/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-11-02"
+  },
+  {
+    "id": "x009",
+    "title": "Vous avez peut-être manqué les vidéos de cette semaine !",
+    "url": "https://www.energiesdelamer.eu/2026/10/30/vous-avez-peut-etre-manque-les-videos-de-cette-semaine-7/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-30"
+  },
+  {
+    "id": "x010",
+    "title": "Jules Nyssen recadre David Lisnard sur la production électrique et industriel de l’éolien en mer",
+    "url": "https://www.energiesdelamer.eu/2026/10/30/jules-nyssen-recadre-david-lisnard-sur-la-production-electrique-et-industriel-de-leolien-en-mer/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-30"
+  },
+  {
+    "id": "x011",
+    "title": "La CRE approuve la procédure et la convention de raccordement des installations d’éoliennes en mer de l’AO 10 au réseau de RTE",
+    "url": "https://www.energiesdelamer.eu/2026/10/28/la-cre-approuve-la-procedure-et-la-convention-de-raccordement-des-installations-deoliennes-en-mer-de-lao-10-au-reseau-de-rte/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-28"
+  },
+  {
+    "id": "x012",
+    "title": "Éolien en mer : pourquoi le méga-projet français Ao10 suscite la controverse",
+    "url": "https://www.sudradio.fr/sud-radio/eolien-en-mer-pourquoi-le-mega-projet-francais-ao10-suscite-la-controverse",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-27"
+  },
+  {
+    "id": "x013",
+    "title": "Éolien en mer en Charente-Maritime : « Oléron souffrira toujours du prix de sortie de son électricité mais l’État est déterminé à soutenir le projet »",
+    "url": "https://www.sudouest.fr/economie/energie/eolien-en-mer-en-charente-maritime-oleron-souffrira-toujours-du-prix-de-sortie-de-son-electricite-mais-l-etat-est-determine-a-soutenir-le-projet-31172886.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-25"
+  },
+  {
+    "id": "x014",
+    "title": "Éolien flottant : le scandale explosif à 63 milliards",
+    "url": "https://vision360etplus.fr/2026/10/20/eolien-flottant-le-scandale-explosif-a-63-milliards/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-21"
+  },
+  {
+    "id": "x015",
+    "title": "Enquête publique Bretagne sud et classement Unesco des mégalithes de Carnac et des rives du Morbihan : 2) Contribution de Sites et Monuments",
+    "url": "https://piebiem.webnode.fr/l/enquete-publique-bretagne-sud-et-classement-unesco-des-megalithes-de-carnac-et-des-rives-du-morbihan-2-contribution-sites-et-monuments/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-20"
+  },
+  {
+    "id": "x016",
+    "title": "News #33-Refus massif du projet éolien Bretagne – Sud",
+    "url": "https://ventdesmaires.fr/news-33-refus-massif-du-projet-eolien-bretagne-sud/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-16"
+  },
+  {
+    "id": "x017",
+    "title": "l'important : s'informer et se faire une opinion",
+    "url": "https://www.gensdebretagne.bzh/eoliennes",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-16"
+  },
+  {
+    "id": "x018",
+    "title": "Tire-bouchon et raccordement éolien : le député morbihannais Jimmy Pahun regrette une occasion manquée",
+    "url": "https://www.ouest-france.fr/bretagne/auray-56400/tire-bouchon-et-raccordement-eolien-le-depute-morbihannais-jimmy-pahun-regrette-une-occasion-manquee-29f512b4-ad29-11f1-8801-66f16947434c",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-16"
+  },
+  {
+    "id": "x019",
+    "title": "Marion Maréchal s’invite dans le débat sur l’éolien en mer en Bretagne Sud",
+    "url": "https://www.ouest-france.fr/politique/marion-marechal-le-pen/marion-marechal-sinvite-dans-le-debat-sur-leolien-en-mer-en-bretagne-sud-1e19445a-9c9f-11f1-bac9-b701f4b3457c",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-15"
+  },
+  {
+    "id": "x020",
+    "title": "Appel d’offres éolien en mer : un premier aperçu des protagonistes",
+    "url": "https://www.greenunivers.com/2026/10/appel-doffres-eolien-en-mer-un-premier-apercu-des-protagonistes-435830/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-12"
+  },
+  {
+    "id": "x021",
+    "title": "Eolien flottant : Eolink placé en redressement judiciaire",
+    "url": "https://www.meretmarine.com/fr/energies-marines/eolien-flottant-eolink-place-en-redressement-judiciaire",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-09"
+  },
+  {
+    "id": "x022",
+    "title": "Éolien en mer : à Oléron comme sur les autres façades maritimes, les candidats à la construction des parcs sortent enfin du bois",
+    "url": "https://www.sudouest.fr/environnement/mer/eolien-en-mer-a-oleron-comme-sur-les-autres-facades-maritimes-les-candidats-a-la-construction-des-parcs-sortent-enfin-du-bois-30971478.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-09"
+  },
+  {
+    "id": "x023",
+    "title": "Éolien en mer : une partie de l’AO10 risque l’échec",
+    "url": "https://montelnews.com/fr/news/30e129ba-41ee-4156-b0e3-8f4c428c5458/eolien-en-mer-une-partie-de-lao10-risque-lechec",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-08"
+  },
+  {
+    "id": "x024",
+    "title": "Éolien flottant : Evolen tire les enseignements des premiers parcs pilotes",
+    "url": "https://www.meretmarine.com/fr/energies-marines/eolien-flottant-evolen-tire-les-enseignements-des-premiers-parcs-pilotes",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-06"
+  },
+  {
+    "id": "x025",
+    "title": "Projet de parc éolien Bretagne Nord-Ouest (BNO) : les avis du public mis en ligne",
+    "url": "https://www.letelegramme.fr/finistere/morlaix-29600/projet-de-parc-eolien-bretagne-nord-ouest-bno-les-avis-du-public-mis-en-ligne-7132986.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-06"
+  },
+  {
+    "id": "x026",
+    "title": "Eoliennes en mer : l'impossible consensus ?",
+    "url": "https://www.youtube.com/watch?v=ymL9kCDYjR8",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-10-03"
+  },
+  {
+    "id": "x027",
+    "title": "Enquête publique sur le raccordement de Bretagne sud : premier bilan une enquête hors norme et une très forte opposition au projet",
+    "url": "https://piebiem.webnode.fr/l/enquete-publique-sur-le-raccordement-de-bretagne-sud-premier-bilan-une-tres-forte-opposition-au-projet/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-09-27"
+  },
+  {
+    "id": "x028",
+    "title": "« Une folie démocratique » : Bellamy attaque les 63 milliards prévus pour l’éolien en mer",
+    "url": "https://www.21news.be/une-folie-democratique-bellamy-attaque-les-63-milliards-prevus-pour-leolien-en-mer/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-09-11"
+  },
+  {
+    "id": "x029",
+    "title": "Projet de parc éolien flottant Bretagne Nord-Ouest : des ateliers ouverts au public mi-septembre",
+    "url": "https://www.letelegramme.fr/finistere/morlaix-29600/projet-de-parc-eolien-flottant-bretagne-nord-ouest-des-ateliers-ouverts-au-public-mi-septembre-7109272.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-09-02"
+  },
+  {
+    "id": "x030",
+    "title": "Eolien flottant : l’échec anglais ne semble pas dissuader le gouvernement français de faire les mêmes coûteuses erreurs",
+    "url": "https://contrepoints.org/eolien-flottant-lechec-anglais-ne-semble-pas-dissuader-le-gouvernement-francais-de-faire-les-memes-couteuses-erreurs/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-08-13"
+  },
+  {
+    "id": "x031",
+    "title": "« Archaïque et rétrograde » : quand Jimmy Pahun tacle David Lappartient sur la question des éoliennes en mer",
+    "url": "https://www.letelegramme.fr/morbihan/auray-56400/archaique-et-retrograde-quand-jimmy-pahun-tacle-david-lappartient-sur-la-question-des-eoliennes-en-mer-7097646.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-08-10"
+  },
+  {
+    "id": "x032",
+    "title": "AO10 : La Commission Européenne valide le programme de financement français",
+    "url": "https://www.revolution-energetique.com/actus/ao10-la-commission-europeenne-valide-le-programme-de-financement-francais/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-07-17"
+  },
+  {
+    "id": "x033",
+    "title": "Éolien flottant : les géants des mers à l’épreuve des premiers électrons",
+    "url": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/43899001361187/eolien-flottant-les-geants-des-mers-a-l-epreuve-des-premiers-electrons",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-07-09"
+  },
+  {
+    "id": "x034",
+    "title": "Seine-Maritime : 625 éoliennes en mer supplémentaires, imposées sans débat",
+    "url": "https://media-web.fr/seine-maritime-625-eoliennes-en-mer-supplementaires-imposees-sans-debat/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-07-07"
+  },
+  {
+    "id": "x035",
+    "title": "Éolien en mer : l’ambition industrielle de l’AO10 menace l’équilibre économique des premiers parcs flottants",
+    "url": "https://www.latribune.fr/article/entreprises-finance/energie-environnement/32317343738040/eolien-en-mer-l-ambition-industrielle-de-l-ao10-menace-l-equilibre-economique-des-premiers-parcs-flottants",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-06-24"
+  },
+  {
+    "id": "x036",
+    "title": "10 GW d'éolien en mer : voici l'appel d'offres géant lancé par la France",
+    "url": "https://www.revolution-energetique.com/actus/10-gw-deolien-en-mer-voici-lappel-doffres-geant-lance-par-la-france/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-06-17"
+  },
+  {
+    "id": "x037",
+    "title": "La FED dénonce l’AO10, “le coup d’estocade porté au nucléaire français”, et exige sa suspension avant la présidentielle",
+    "url": "https://www.economiematin.fr/la-fed-denonce-lao10-le-coup-destocade-porte-au-nucleaire-francais-et-exige-sa-suspension-avant-la-presidentielle",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-06-17"
+  },
+  {
+    "id": "x038",
+    "title": "Éolien en mer : la France lance un appel d'offres géant pour démultiplier ses capacités",
+    "url": "https://batinfo.com/actualite/eolien-en-mer-la-france-lance-un-appel-d-offres-geant-pour-demultiplier-ses-capacites_36327",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-06-15"
+  },
+  {
+    "id": "x039",
+    "title": "La Commision de régulation de l’énergie française (CRE) émet des réserves sur l’AO10",
+    "url": "https://www.energiesdelamer.eu/2026/05/21/la-commision-de-regulation-de-lenergie-francaise-cre-emet-des-reserves-sur-la010/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-05-21"
+  },
+  {
+    "id": "x040",
+    "title": "Eolien en mer: le régulateur de l'énergie ouvre la voie au prochain appel d'offres",
+    "url": "https://www.connaissancedesenergies.org/afp/eolien-en-mer-le-regulateur-de-lenergie-ouvre-la-voie-au-prochain-appel-doffres-260520",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-05-20"
+  },
+  {
+    "id": "x041",
+    "title": "Eolien en mer : RTE n’a pas encore de visibilité sur l’AO10",
+    "url": "https://www.greenunivers.com/2026/05/eolien-en-mer-rte-na-pas-encore-de-visibilite-sur-lao10-423516/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-05-07"
+  },
+  {
+    "id": "x042",
+    "title": "Éolien en mer : un nouvel appel d’offres lancé pour le parc au large d’Oléron",
+    "url": "https://www.sudouest.fr/charente-maritime/ile-d-oleron/eolien-en-mer-un-nouvel-appel-d-offres-lance-pour-le-parc-au-large-d-oleron-28541909.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-04-02"
+  },
+  {
+    "id": "x043",
+    "title": "« Votre association perd-elle son âme ? » : en Bretagne sud, le partenariat entre le festival Pêcheurs du monde et le porteur du projet de parc éolien flottant fait polémique",
+    "url": "https://www.letelegramme.fr/morbihan/lorient-56100/votre-association-perd-elle-son-ame-en-bretagne-sud-le-partenariat-entre-le-festival-pecheurs-du-monde-et-le-porteur-du-projet-de-parc-eolien-flottant-fait-polemique-7011352.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-03-23"
+  },
+  {
+    "id": "x044",
+    "title": "Fonderie de Bretagne : l’entreprise de Caudan veut se diversifier dans le domaine de l’éolien",
+    "url": "https://www.letelegramme.fr/morbihan/lorient-56100/fonderie-de-bretagne-lentreprise-de-caudan-veut-se-diversifier-dans-le-domaine-de-leolien-7001663.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-03-11"
+  },
+  {
+    "id": "x045",
+    "title": "Deux nouvelles mobilisations en vue contre le parc éolien en mer de Bretagne Sud, les 18 janvier et 14 février",
+    "url": "https://www.letelegramme.fr/bretagne/deux-nouvelles-mobilisations-en-vue-contre-le-parc-eolien-en-mer-de-bretagne-sud-les-18-janvier-et-14-fevrier-6957050.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2026-01-04"
+  },
+  {
+    "id": "x046",
+    "title": "Parc éolien flottant: \"depuis le départ, nous ne sommes pas entendus \"",
+    "url": "https://france3-regions.franceinfo.fr/bretagne/parc-eolien-flottant-depuis-le-depart-nous-ne-sommes-pas-entendus-3261635.html",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-12-05"
+  },
+  {
+    "id": "x047",
+    "title": "Parc éolien en mer flottant en Bretagne-Sud : une instance de concertation et de suivi installée",
+    "url": "https://www.letelegramme.fr/morbihan/parc-eolien-en-mer-flottant-en-bretagne-sud-une-instance-de-concertation-et-de-suivi-installee-6941164.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-12-04"
+  },
+  {
+    "id": "x048",
+    "title": "Les oppositions se formalisent contre le parc éolien en mer en Bretagne sud",
+    "url": "https://lemarin.ouest-france.fr/energie/energies-marines/les-oppositions-se-formalisent-contre-le-parc-eolien-en-mer-en-bretagne-sud-8d49e26c-cfb3-11f0-b23a-af5f5b40838c?vid=2137473&mediego_euid=2137473",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-12-03"
+  },
+  {
+    "id": "x049",
+    "title": "1er Rapport intermédiaire de la concertation continue",
+    "url": "https://www.debatpublic.fr/sites/default/files/2025-12/Rapport%20n%C2%B01%20AO9%20Vdef%202%20d%C3%A9c%202025.pdf",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-12-02"
+  },
+  {
+    "id": "x050",
+    "title": "« C’est une vraie honte ! » : à Groix, le projet de parc éolien flottant anime le conseil municipal",
+    "url": "https://www.letelegramme.fr/morbihan/groix-56590/cest-une-vraie-honte-a-groix-le-projet-de-parc-eolien-flottant-anime-le-conseil-municipal-6932498.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-11-20"
+  },
+  {
+    "id": "x051",
+    "title": "Éolien en mer en Bretagne sud : deux associations demandent la prolongation du délai de consultation des communes",
+    "url": "https://www.letelegramme.fr/morbihan/erdeven-56410/eolien-en-mer-en-bretagne-sud-deux-associations-demandent-la-prolongation-du-delai-de-consultation-des-communes-6929774.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-11-16"
+  },
+  {
+    "id": "x052",
+    "title": "4è Rapport intermédiaire de la concertation continue",
+    "url": "",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-10-31",
+    "access": "Référence interne au corpus, URL non publiable"
+  },
+  {
+    "id": "x053",
+    "title": "11 milliards d’euros : voici l'aide XXL accordée aux futurs parcs éoliens flottants français",
+    "url": "https://www.revolution-energetique.com/actus/11-milliards-deuros-voici-laide-xxl-accordee-aux-futurs-parcs-eoliens-flottants-francais/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-08-08"
+  },
+  {
+    "id": "x054",
+    "title": "« Tout est fait pour éradiquer les pêcheurs » : à Lorient, ils s’opposent au développement de l’éolien en mer [Vidéo]",
+    "url": "https://www.letelegramme.fr/morbihan/lorient-56100/tout-est-fait-pour-eradiquer-les-pecheurs-a-lorient-ils-sopposent-au-developpement-de-leolien-en-mer-video-6840364.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2025-06-21"
+  },
+  {
+    "id": "x055",
+    "title": "Eolien en mer : Pourquoi le Béglais Valorem se raccorde-t-il au projet de parc au large de l’île d’Oléron ?",
+    "url": "https://www.20minutes.fr/planete/4051640-20230906-eolien-mer-pourquoi-beglais-valorem-raccorde-projet-parc-large-ile-oleron",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-09-06"
+  },
+  {
+    "id": "x056",
+    "title": "Future ligne Oléron-Deux-Sèvres : les 11 communes potentiellement traversées",
+    "url": "https://www.lanouvellerepublique.fr/deux-sevres/future-ligne-oleron-deux-sevres-les-11-communes-potentiellement-traversees",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-07-18"
+  },
+  {
+    "id": "x057",
+    "title": "Publication du cahier des charges de la procédure concurrentielle dite \"AO5\" portant sur un parc éolien en mer flottant au Sud de la Bretagne",
+    "url": "https://www.cre.fr/Actualites/publication-du-cahier-des-charges-de-la-procedure-concurrentielle-dite-ao5-portant-sur-un-parc-eolien-en-mer-flottant-au-sud-de-la-bretagne",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-06-08"
+  },
+  {
+    "id": "x058",
+    "title": "L’éolien flottant, une réponse aux enjeux climatiques et un gisement d’emplois en Bretagne",
+    "url": "https://www.bretagne.bzh/actualites/leolien-flottant-une-reponse-aux-enjeux-climatiques-et-un-gisement-demplois-en-bretagne/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-05-11"
+  },
+  {
+    "id": "x059",
+    "title": "Classement des mégalithes à l’Unesco : « l’atterrage n’est plus un problème » Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/auray/classement-des-megalithes-a-l-unesco-l-atterrage-n-est-plus-un-probleme-29-04-2023-13327500.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-04-28"
+  },
+  {
+    "id": "x060",
+    "title": "Parc éolien flottant connecté à Erdeven : Les Gardiens du large redoutent « une profanation d’une culture mégalithique » Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/auray/parc-eolien-flottant-connecte-a-erdeven-les-gardiens-du-large-redoutent-une-profanation-d-une-culture-megalithique-19-04-2023-13321582.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-04-19"
+  },
+  {
+    "id": "x061",
+    "title": "Le parc éolien flottant de Bretagne Sud sera connecté à la terre à Erdeven",
+    "url": "https://www.letelegramme.fr/morbihan/le-parc-eolien-flottant-de-bretagne-sud-sera-connecte-a-la-terre-a-erdeven-12-04-2023-13316679.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-04-12"
+  },
+  {
+    "id": "x062",
+    "title": "Projet éolien en mer d’Oléron : qui sont les neuf candidats ?",
+    "url": "https://www.sudouest.fr/economie/energie/projet-eolien-en-mer-d-oleron-qui-sont-les-neuf-candidats-14598890.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-03-29"
+  },
+  {
+    "id": "x063",
+    "title": "Opération séduction sur le projet éolien en mer d’Oléron",
+    "url": "https://www.sudouest.fr/charente-maritime/ile-d-oleron/operation-seduction-sur-le-projet-eolien-en-mer-d-oleron-14526218.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-03-23"
+  },
+  {
+    "id": "x064",
+    "title": "La Commission européenne autorise la France à soutenir un projet d’éolien en mer flottant",
+    "url": "https://www.techniques-ingenieur.fr/actualite/articles/la-commission-europeenne-autorise-la-france-a-soutenir-un-projet-deolien-en-mer-flottant-120761/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-03-01"
+  },
+  {
+    "id": "x065",
+    "title": "Ce que l’on sait de la future ligne électrique entre Oléron et les Deux-Sèvres",
+    "url": "https://www.lanouvellerepublique.fr/deux-sevres/commune/granzay-gript/ce-que-l-on-sait-de-la-future-ligne-electrique-entre-oleron-et-les-deux-sevres",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2023-02-10"
+  },
+  {
+    "id": "x066",
+    "title": "Vent de fronde, à Groix, contre le projet d’implantation d’éoliennes Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/ile-de-groix/vent-de-fronde-a-groix-contre-le-projet-d-implantation-d-eoliennes-02-10-2022-13191195.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-10-02"
+  },
+  {
+    "id": "x067",
+    "title": "Parc éolien flottant au large de Belle-Île : le département du Morbihan dénonce le manque de concertation",
+    "url": "https://www.francebleu.fr/infos/environnement/parc-eolien-flottant-au-large-de-belle-ile-le-departement-du-morbihan-denonce-le-manque-de-1664435887",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-29"
+  },
+  {
+    "id": "x068",
+    "title": "Eolien flottant au large du sud de la Bretagne : la localisation du parc dévoilée",
+    "url": "https://france3-regions.francetvinfo.fr/bretagne/morbihan/lorient/eolien-flottant-au-large-du-sud-de-la-bretagne-la-localisation-du-parc-devoilee-2623692.html",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-28"
+  },
+  {
+    "id": "x069",
+    "title": "Morbihan. Éoliennes au large de Groix et Belle Île : déjà 16 320 signatures contre le projet",
+    "url": "https://www.ouest-france.fr/bretagne/quiberon-56170/morbihan-eoliennes-au-large-de-groix-et-belle-ile-deja-16-320-signatures-contre-le-projet-94b7a040-35bd-11ed-b061-2c67b275d76b",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-16"
+  },
+  {
+    "id": "x070",
+    "title": "Parc éolien au large d’Oléron : deux recours déposés",
+    "url": "https://www.lantenne.com/Parc-eolien-au-large-d-Oleron-deux-recours-deposes_a60135.html",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-14"
+  },
+  {
+    "id": "x071",
+    "title": "Éolien en mer : deux recours déposés contre le projet au large de Oléron",
+    "url": "https://www.sudouest.fr/economie/energie/eolien-en-mer-deux-recours-deposes-contre-le-projet-au-large-de-oleron-12256383.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-12"
+  },
+  {
+    "id": "x072",
+    "title": "L’association « Les gardiens du large » réaffirme son opposition au projet éolien morbihannais",
+    "url": "https://www.letelegramme.fr/bretagne/l-association-les-gardiens-du-large-reaffirme-son-opposition-au-projet-eolien-morbihannais-07-09-2022-13174661.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-09-07"
+  },
+  {
+    "id": "x073",
+    "title": "Parc éolien à Belle-Île : des associations réagissent à la proposition du député Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/auray/parc-eolien-a-belle-ile-des-associations-reagissent-a-la-proposition-du-depute-28-07-2022-13128802.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-07-28"
+  },
+  {
+    "id": "x074",
+    "title": "Jimmy Pahun : Le parc éolien Bretagne Sud « c’est mon combat du moment » Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/auray/jimmy-pahun-le-parc-eolien-bretagne-sud-c-est-mon-combat-du-moment-28-07-2022-13128450.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-07-28"
+  },
+  {
+    "id": "x075",
+    "title": "Le défi industriel de l’éolien flottant au large de Groix et Belle-Île",
+    "url": "https://www.lejournaldesentreprises.com/morbihan/article/le-defi-industriel-de-leolien-flottant-au-large-de-groix-et-belle-ile-2042583",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-07-18"
+  },
+  {
+    "id": "x076",
+    "title": "Les campagnes d’études en mer reprennent pour le projet d’éoliennes flottantes de Bretagne Sud",
+    "url": "https://www.letelegramme.fr/morbihan/auray/les-campagnes-d-etudes-en-mer-reprennent-pour-le-projet-d-eoliennes-flottantes-de-bretagne-sud-14-07-2022-13111368.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-07-14"
+  },
+  {
+    "id": "x077",
+    "title": "Législatives : « Nous voulons embêter les parlementaires à l’opposé de nos valeurs, comme Sandrine Rousseau »",
+    "url": "https://www.lejdd.fr/Politique/legislatives-nous-voulons-embeter-les-parlementaires-a-loppose-de-nos-valeurs-comme-sandrine-rousseau-4113888",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-05-26"
+  },
+  {
+    "id": "x078",
+    "title": "La zone de raccordement électrique du parc éolien flottant au sud de la Bretagne se précise",
+    "url": "https://www.letelegramme.fr/dossiers/un-parc-eolien-au-large-de-groix/la-zone-de-raccordement-electrique-du-parc-eolien-flottant-au-sud-de-la-bretagne-se-precise-29-03-2022-12964884.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-03-29"
+  },
+  {
+    "id": "x079",
+    "title": "Eolien flottant en Bretagne-Sud. Un atterrage plus à l’est",
+    "url": "",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-03-29",
+    "access": "Référence interne au corpus, URL non publiable"
+  },
+  {
+    "id": "x080",
+    "title": "Éoliennes flottantes au large de Groix : « On ne veut pas laisser faire n’importe quoi » Réservé aux abonnés",
+    "url": "https://www.letelegramme.fr/morbihan/lorient/eoliennes-flottantes-au-large-de-groix-on-ne-veut-pas-laisser-faire-n-importe-quoi-10-03-2022-12938045.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-03-10"
+  },
+  {
+    "id": "x081",
+    "title": "Moulins du mervent présent à Ocean BtoB",
+    "url": "https://www.eolfi.com/fr/medias/938-Moulins-du-mervent-present-a-Ocean-BtoB",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-02-25"
+  },
+  {
+    "id": "x082",
+    "title": "Parc éolien flottant en Bretagne Sud : venez échanger sur le projet !",
+    "url": "https://www.bretagne.bzh/actualites/parc-eolien-flottant-en-bretagne-sud-venez-echanger-sur-le-projet/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-02-14"
+  },
+  {
+    "id": "x083",
+    "title": "Parc éolien de Groix-Belle-Ile : report de trois mois de la remise des offres",
+    "url": "https://www.letelegramme.fr/dossiers/un-parc-eolien-au-large-de-groix/parc-eolien-de-groix-belle-ile-report-de-trois-mois-de-la-remise-des-offres-18-01-2022-12906665.php",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2022-01-18"
+  },
+  {
+    "id": "x084",
+    "title": "50 GW d’éolien en mer potentiels pour la France d’ici 2050",
+    "url": "https://www.lemondedelenergie.com/eolien-en-mer-france-2050/2021/10/13/",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2021-10-13"
+  },
+  {
+    "id": "x085",
+    "title": "Parc éolien au large de l'île d'Oléron : \"J'aimerais comprendre pourquoi on fait des projets aussi monstrueux\"",
+    "url": "https://france3-regions.francetvinfo.fr/nouvelle-aquitaine/charente-maritime/parc-eolien-au-large-de-l-ile-d-oleron-j-aimerais-comprendre-pourquoi-on-fait-des-projets-aussi-monstrueux-2276644.html",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2021-10-03"
+  },
+  {
+    "id": "x086",
+    "title": "Éoliennes: sur l’île d’Oléron, un «non ferme et définitif» au parc offshore",
+    "url": "https://www.lefigaro.fr/politique/eoliennes-sur-l-ile-d-oleron-un-non-ferme-et-definitif-au-parc-offshore-20210929",
+    "kind": "corpus",
+    "origin": "Excel fourni",
+    "collected": "2021-09-29"
+  }
+]

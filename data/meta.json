@@ -1,0 +1,36 @@
+{
+  "updated": "2026-11-26",
+  "version": "1.0.0",
+  "status": {
+    "service": "En service",
+    "raccorde": "Raccordé / installation",
+    "developpement": "Attribué / développement",
+    "instruction": "Offres en instruction"
+  },
+  "facades": [
+    "Manche Est – mer du Nord",
+    "Nord Atlantique – Manche Ouest",
+    "Sud Atlantique",
+    "Méditerranée"
+  ],
+  "history": [
+    {
+      "ao": "AO7",
+      "title": "Oléron : procédure infructueuse",
+      "note": "Septembre 2025 ; projet relancé dans AO10.",
+      "sources": [
+        "bp",
+        "oleron"
+      ]
+    },
+    {
+      "ao": "AO9",
+      "title": "Fusion dans AO10",
+      "note": "Bretagne Sud 2, Narbonnaise 2 et Golfe de Fos 2 repris ; aucune puissance ajoutée deux fois.",
+      "sources": [
+        "gov10",
+        "bno"
+      ]
+    }
+  ]
+}

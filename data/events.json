@@ -1,0 +1,1149 @@
+[
+  {
+    "id": "sn2022",
+    "date": "2022-11-23",
+    "dateKind": "fait",
+    "title": "Saint-Nazaire : mise en service",
+    "summary": "Premier parc éolien en mer commercial français.",
+    "category": "Avancement",
+    "projects": [
+      "sn"
+    ],
+    "sources": [
+      "be24"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "2024-05",
+    "date": "2024-05",
+    "dateKind": "fait",
+    "title": "Fécamp et Saint-Brieuc en service",
+    "summary": "Mise en service intégrale des deux parcs en mai.",
+    "category": "Avancement",
+    "projects": [
+      "fec",
+      "sb"
+    ],
+    "sources": [
+      "be24"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "ao5-award",
+    "date": "2024-05-24",
+    "dateKind": "fait",
+    "title": "Désignation officielle de Pennavel",
+    "summary": "Lauréat Elicio / BayWa r.e. ; 250 MW flottants.",
+    "category": "Avancement",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "law5",
+      "cre24"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "ao6-award",
+    "date": "2024-12",
+    "dateKind": "fait",
+    "title": "Lauréats AO6",
+    "summary": "Deux parcs flottants de 250 MW attribués en Méditerranée.",
+    "category": "Avancement",
+    "projects": [
+      "nar1",
+      "fos1"
+    ],
+    "sources": [
+      "cre24",
+      "rte"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "ao7-fail",
+    "date": "2025-09",
+    "dateKind": "fait",
+    "title": "AO7 infructueux ; AO8 attribué",
+    "summary": "Oléron est relancé ultérieurement dans AO10 ; Centre Manche 2 est attribué.",
+    "category": "Avancement",
+    "projects": [
+      "ol1",
+      "cm2"
+    ],
+    "sources": [
+      "bp"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "cm1-grid",
+    "date": "2025-09-02",
+    "dateKind": "fait",
+    "title": "Centre Manche 1 : enquête publique raccordement",
+    "summary": "Période du 2 septembre au 14 octobre 2025.",
+    "category": "Raccordement",
+    "projects": [
+      "cm1"
+    ],
+    "sources": [
+      "cm1"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "die-grid",
+    "date": "2026-04-14",
+    "dateKind": "fait",
+    "title": "Dieppe : raccordement disponible",
+    "summary": "RTE annonce la mise à disposition des ouvrages.",
+    "category": "Raccordement",
+    "projects": [
+      "die"
+    ],
+    "sources": [
+      "dieppe"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "ao10-launch",
+    "date": "2026-06-12",
+    "dateKind": "fait",
+    "title": "AO10 : publication du cahier des charges",
+    "summary": "Onze lots ; fusion AO9/AO10 et réintégration d’Oléron.",
+    "category": "Avancement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "gov10",
+      "bno",
+      "oleron"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "ao10-grid",
+    "date": "2026-09-10",
+    "dateKind": "fait",
+    "title": "CRE : approbation des conventions PPE3",
+    "summary": "Procédure de raccordement évolutive pour huit lots PPE3.",
+    "category": "Raccordement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "ol1",
+      "glc1a",
+      "glc1b",
+      "glc2"
+    ],
+    "sources": [
+      "grid10"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "bs-grid",
+    "date": "2026-08-17",
+    "dateKind": "fait",
+    "title": "Bretagne Sud : ouverture de l’enquête publique",
+    "summary": "Enquête de raccordement des deux parcs jusqu’au 28 septembre.",
+    "category": "Raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "grid5"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "ao10-close",
+    "date": "2026-10-12",
+    "dateKind": "fait",
+    "title": "AO10 : clôture des dépôts",
+    "summary": "Les offres sont en instruction ; les candidatures individuelles ne sont pas assimilées à des lauréats.",
+    "category": "Avancement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "cre10"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "ao10-next",
+    "date": "2027-02",
+    "dateKind": "prévision",
+    "title": "Attribution AO10 visée",
+    "summary": "Échéance annoncée par le gouvernement ; non garantie.",
+    "category": "Avancement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "gov10"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x002",
+    "date": "2026-11-26",
+    "dateKind": "collecte",
+    "title": "L’éolien flottant doit se coordonner pour accélérer son industrialisation",
+    "summary": "Industrialisation du flottant : coordination de filière jugée nécessaire.",
+    "category": "Industrie",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x002"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x003",
+    "date": "2026-11-25",
+    "dateKind": "collecte",
+    "title": "Les Gardiens du Large - Facebook Post",
+    "summary": "Les Gardiens du Large mettent en doute la solidité de BayWa et l’avenir de Pennavel. Allégation militante, pas une preuve de retrait.",
+    "category": "Industrie",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x003"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x004",
+    "date": "2026-11-25",
+    "dateKind": "collecte",
+    "title": "Raccordement de la zone éolienne Bretagne sud : avis défavorable de FNE-Bretagne, Bretagne vivante, Eaux et rivières de Bretagne, UMIVEM",
+    "summary": "PIEBÎEM relaie un avis défavorable de quatre associations environnementales au raccordement ; biodiversité et choix de zone contestés.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x004"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x005",
+    "date": "2026-11-23",
+    "dateKind": "collecte",
+    "title": "Assemblée Générale PIEBIEM 2026 : bilan d’une année de forte mobilisation",
+    "summary": "PIEBÎEM décrit ses actions de mobilisation, démarches institutionnelles et oppositions d’élus. Bilan déclaré par l’association.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x005"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x006",
+    "date": "2026-11-07",
+    "dateKind": "collecte",
+    "title": "Le géant des énergies renouvelables BayWa r.e. réduit ses effectifs pour se maintenir à flot",
+    "summary": "La presse rapporte une réorganisation et réduction d’effectifs de BayWa r.e. en France ; effet sur Pennavel non établi.",
+    "category": "Industrie",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x006"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x007",
+    "date": "2026-11-05",
+    "dateKind": "collecte",
+    "title": "Rapport AO10 n°2.pdf",
+    "summary": "Rapport intermédiaire du garant sur la concertation continue NAMO, daté du 5 novembre 2026.",
+    "category": "Concertation",
+    "projects": [
+      "bno"
+    ],
+    "sources": [
+      "x007"
+    ],
+    "scope": "façade"
+  },
+  {
+    "id": "x008",
+    "date": "2026-11-02",
+    "dateKind": "collecte",
+    "title": "Jules Nyssen « recadre » David Lisnard sur la production électrique et le coût de l’éolien en mer",
+    "summary": "Débat politique sur le coût et l’utilité de l’éolien en mer entre Jules Nyssen et David Lisnard.",
+    "category": "Politique",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x008"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x012",
+    "date": "2026-10-27",
+    "dateKind": "collecte",
+    "title": "Éolien en mer : pourquoi le méga-projet français Ao10 suscite la controverse",
+    "summary": "Article critique du coût, du calendrier et des impacts environnementaux de l’AO10.",
+    "category": "Politique",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x012"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x013",
+    "date": "2026-10-25",
+    "dateKind": "collecte",
+    "title": "Éolien en mer en Charente-Maritime : « Oléron souffrira toujours du prix de sortie de son électricité mais l’État est déterminé à soutenir le projet »",
+    "summary": "La presse souligne les enjeux de prix de sortie et le soutien de l’État au projet Oléron.",
+    "category": "Industrie",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x013"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x015",
+    "date": "2026-10-20",
+    "dateKind": "collecte",
+    "title": "Enquête publique Bretagne sud et classement Unesco des mégalithes de Carnac et des rives du Morbihan : 2) Contribution de Sites et Monuments",
+    "summary": "Sites & Monuments contribue à l’enquête publique et soulève les enjeux du patrimoine mégalithique.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x015"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x018",
+    "date": "2026-10-16",
+    "dateKind": "collecte",
+    "title": "Tire-bouchon et raccordement éolien : le député morbihannais Jimmy Pahun regrette une occasion manquée",
+    "summary": "Jimmy Pahun regrette que la rénovation du Tire-Bouchon ne soit pas couplée au raccordement sur ce tracé.",
+    "category": "Raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x018"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x019",
+    "date": "2026-10-15",
+    "dateKind": "collecte",
+    "title": "Marion Maréchal s’invite dans le débat sur l’éolien en mer en Bretagne Sud",
+    "summary": "Marion Maréchal intervient dans le débat local sur l’éolien en mer.",
+    "category": "Politique",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x019"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x020",
+    "date": "2026-10-12",
+    "dateKind": "collecte",
+    "title": "Appel d’offres éolien en mer : un premier aperçu des protagonistes",
+    "summary": "La presse spécialisée évoque les candidats ; l’extrait ne permet pas de les confirmer.",
+    "category": "Industrie",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x020"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x021",
+    "date": "2026-10-09",
+    "dateKind": "collecte",
+    "title": "Eolien flottant : Eolink placé en redressement judiciaire",
+    "summary": "Redressement judiciaire d’Eolink rapporté ; ne pas assimiler cette entreprise à Pennavel.",
+    "category": "Industrie",
+    "projects": [],
+    "sources": [
+      "x021"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x022",
+    "date": "2026-10-09",
+    "dateKind": "collecte",
+    "title": "Éolien en mer : à Oléron comme sur les autres façades maritimes, les candidats à la construction des parcs sortent enfin du bois",
+    "summary": "La presse évoque les candidatures et les enjeux économiques du nouveau lot Oléron.",
+    "category": "Industrie",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x022"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x023",
+    "date": "2026-10-08",
+    "dateKind": "collecte",
+    "title": "Éolien en mer : une partie de l’AO10 risque l’échec",
+    "summary": "Une responsable d’EnBW alerte sur un risque de non-attribution de certains lots, notamment flottants.",
+    "category": "Industrie",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x023"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x025",
+    "date": "2026-10-06",
+    "dateKind": "collecte",
+    "title": "Projet de parc éolien Bretagne Nord-Ouest (BNO) : les avis du public mis en ligne",
+    "summary": "Cinq ateliers publics du 14 au 21 septembre ; paysage, biodiversité, retombées économiques discutés.",
+    "category": "Concertation",
+    "projects": [
+      "bno"
+    ],
+    "sources": [
+      "x025"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x027",
+    "date": "2026-09-27",
+    "dateKind": "collecte",
+    "title": "Enquête publique sur le raccordement de Bretagne sud : premier bilan une enquête hors norme et une très forte opposition au projet",
+    "summary": "PIEBÎEM présente un bilan préliminaire défavorable de l’enquête ; chiffres non assimilés à un résultat officiel.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x027"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x028",
+    "date": "2026-09-11",
+    "dateKind": "collecte",
+    "title": "« Une folie démocratique » : Bellamy attaque les 63 milliards prévus pour l’éolien en mer",
+    "summary": "François-Xavier Bellamy critique le financement de l’éolien en mer.",
+    "category": "Politique",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x028"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x029",
+    "date": "2026-09-02",
+    "dateKind": "collecte",
+    "title": "Projet de parc éolien flottant Bretagne Nord-Ouest : des ateliers ouverts au public mi-septembre",
+    "summary": "Annonce d’ateliers publics BNO pour septembre.",
+    "category": "Concertation",
+    "projects": [
+      "bno"
+    ],
+    "sources": [
+      "x029"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x031",
+    "date": "2026-08-10",
+    "dateKind": "collecte",
+    "title": "« Archaïque et rétrograde » : quand Jimmy Pahun tacle David Lappartient sur la question des éoliennes en mer",
+    "summary": "Désaccord public entre Jimmy Pahun et David Lappartient sur l’éolien en mer.",
+    "category": "Politique",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x031"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x032",
+    "date": "2026-07-17",
+    "dateKind": "collecte",
+    "title": "AO10 : La Commission Européenne valide le programme de financement français",
+    "summary": "Le corpus rapporte une validation du régime de financement français par la Commission européenne.",
+    "category": "Avancement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x032"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x034",
+    "date": "2026-07-07",
+    "dateKind": "collecte",
+    "title": "Seine-Maritime : 625 éoliennes en mer supplémentaires, imposées sans débat",
+    "summary": "Une publication critique le développement offshore en Seine-Maritime et les impacts des ouvrages THT.",
+    "category": "Opposition",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3"
+    ],
+    "sources": [
+      "x034"
+    ],
+    "scope": "façade"
+  },
+  {
+    "id": "x035",
+    "date": "2026-06-24",
+    "dateKind": "collecte",
+    "title": "Éolien en mer : l’ambition industrielle de l’AO10 menace l’équilibre économique des premiers parcs flottants",
+    "summary": "La presse alerte sur les conditions économiques des premiers parcs flottants face au changement d’échelle.",
+    "category": "Industrie",
+    "projects": [
+      "bs1",
+      "nar1",
+      "fos1"
+    ],
+    "sources": [
+      "x035"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x037",
+    "date": "2026-06-17",
+    "dateKind": "collecte",
+    "title": "La FED dénonce l’AO10, “le coup d’estocade porté au nucléaire français”, et exige sa suspension avant la présidentielle",
+    "summary": "La FED demande la suspension de l’AO10, en invoquant notamment le mix électrique.",
+    "category": "Politique",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x037"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x039",
+    "date": "2026-05-21",
+    "dateKind": "collecte",
+    "title": "La Commision de régulation de l’énergie française (CRE) émet des réserves sur l’AO10",
+    "summary": "Réserves de la CRE sur le projet de cahier des charges AO10, avant son lancement.",
+    "category": "Avancement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x039"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x041",
+    "date": "2026-05-07",
+    "dateKind": "collecte",
+    "title": "Eolien en mer : RTE n’a pas encore de visibilité sur l’AO10",
+    "summary": "Un article rapporte un manque de visibilité de RTE sur AO10 en mai ; signal historique, non présumé actuel.",
+    "category": "Raccordement",
+    "projects": [
+      "fgl1",
+      "fgl2",
+      "fgl3",
+      "bno",
+      "bs2",
+      "ol1",
+      "nar2",
+      "glc1a",
+      "glc1b",
+      "glc2",
+      "fos2"
+    ],
+    "sources": [
+      "x041"
+    ],
+    "scope": "programme"
+  },
+  {
+    "id": "x042",
+    "date": "2026-04-02",
+    "dateKind": "collecte",
+    "title": "Éolien en mer : un nouvel appel d’offres lancé pour le parc au large d’Oléron",
+    "summary": "Relance annoncée de la procédure Oléron.",
+    "category": "Avancement",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x042"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x043",
+    "date": "2026-03-23",
+    "dateKind": "collecte",
+    "title": "« Votre association perd-elle son âme ? » : en Bretagne sud, le partenariat entre le festival Pêcheurs du monde et le porteur du projet de parc éolien flottant fait polémique",
+    "summary": "Controverse autour du partenariat entre Pennavel et le festival Pêcheurs du monde.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x043"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x044",
+    "date": "2026-03-11",
+    "dateKind": "collecte",
+    "title": "Fonderie de Bretagne : l’entreprise de Caudan veut se diversifier dans le domaine de l’éolien",
+    "summary": "La Fonderie de Bretagne explore une diversification dans l’éolien.",
+    "category": "Industrie",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x044"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x045",
+    "date": "2026-01-04",
+    "dateKind": "collecte",
+    "title": "Deux nouvelles mobilisations en vue contre le parc éolien en mer de Bretagne Sud, les 18 janvier et 14 février",
+    "summary": "Deux mobilisations annoncées pour janvier et février 2026 ; réalisation à confirmer.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x045"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x047",
+    "date": "2025-12-04",
+    "dateKind": "collecte",
+    "title": "Parc éolien en mer flottant en Bretagne-Sud : une instance de concertation et de suivi installée",
+    "summary": "Installation annoncée d’une instance de concertation et de suivi.",
+    "category": "Concertation",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x047"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x048",
+    "date": "2025-12-03",
+    "dateKind": "collecte",
+    "title": "Les oppositions se formalisent contre le parc éolien en mer en Bretagne sud",
+    "summary": "La presse rapporte la formalisation d’oppositions locales.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x048"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x049",
+    "date": "2025-12-02",
+    "dateKind": "collecte",
+    "title": "1er Rapport intermédiaire de la concertation continue",
+    "summary": "Premier rapport intermédiaire de concertation continue.",
+    "category": "Concertation",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x049"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x052",
+    "date": "2025-10-31",
+    "dateKind": "collecte",
+    "title": "4è Rapport intermédiaire de la concertation continue",
+    "summary": "Quatrième rapport intermédiaire de concertation continue.",
+    "category": "Concertation",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x052"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x054",
+    "date": "2025-06-21",
+    "dateKind": "collecte",
+    "title": "« Tout est fait pour éradiquer les pêcheurs » : à Lorient, ils s’opposent au développement de l’éolien en mer [Vidéo]",
+    "summary": "Des pêcheurs expriment leur opposition lors d’une mobilisation à Lorient.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x054"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x055",
+    "date": "2023-09-06",
+    "dateKind": "collecte",
+    "title": "Eolien en mer : Pourquoi le Béglais Valorem se raccorde-t-il au projet de parc au large de l’île d’Oléron ?",
+    "summary": "Partenariat RWE / Valorem annoncé dans le cadre de l’ancien AO7 ; non reconduit automatiquement dans AO10.",
+    "category": "Industrie",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x055"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x056",
+    "date": "2023-07-18",
+    "dateKind": "collecte",
+    "title": "Future ligne Oléron-Deux-Sèvres : les 11 communes potentiellement traversées",
+    "summary": "La presse documente les communes potentiellement traversées par le raccordement historique Oléron–Deux-Sèvres.",
+    "category": "Raccordement",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x056"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x057",
+    "date": "2023-06-08",
+    "dateKind": "collecte",
+    "title": "Publication du cahier des charges de la procédure concurrentielle dite \"AO5\" portant sur un parc éolien en mer flottant au Sud de la Bretagne",
+    "summary": "Publication du cahier des charges AO5.",
+    "category": "Avancement",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x057"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x058",
+    "date": "2023-05-11",
+    "dateKind": "collecte",
+    "title": "L’éolien flottant, une réponse aux enjeux climatiques et un gisement d’emplois en Bretagne",
+    "summary": "La région Bretagne présente le flottant comme opportunité climatique et d’emplois.",
+    "category": "Politique",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x058"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x060",
+    "date": "2023-04-19",
+    "dateKind": "collecte",
+    "title": "Parc éolien flottant connecté à Erdeven : Les Gardiens du large redoutent « une profanation d’une culture mégalithique » Réservé aux abonnés",
+    "summary": "Les Gardiens du Large contestent l’atterrage à Erdeven en invoquant le patrimoine.",
+    "category": "Opposition",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x060"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x061",
+    "date": "2023-04-12",
+    "dateKind": "collecte",
+    "title": "Le parc éolien flottant de Bretagne Sud sera connecté à la terre à Erdeven",
+    "summary": "Atterrage à Erdeven annoncé dans la presse.",
+    "category": "Raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x061"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x066",
+    "date": "2022-10-02",
+    "dateKind": "collecte",
+    "title": "Vent de fronde, à Groix, contre le projet d’implantation d’éoliennes Réservé aux abonnés",
+    "summary": "Contestations rapportées à Groix.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x066"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x067",
+    "date": "2022-09-29",
+    "dateKind": "collecte",
+    "title": "Parc éolien flottant au large de Belle-Île : le département du Morbihan dénonce le manque de concertation",
+    "summary": "Le département du Morbihan critique la concertation sur le projet.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x067"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x068",
+    "date": "2022-09-28",
+    "dateKind": "collecte",
+    "title": "Eolien flottant au large du sud de la Bretagne : la localisation du parc dévoilée",
+    "summary": "Localisation du parc Bretagne Sud dévoilée.",
+    "category": "Avancement",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x068"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x069",
+    "date": "2022-09-16",
+    "dateKind": "collecte",
+    "title": "Morbihan. Éoliennes au large de Groix et Belle Île : déjà 16 320 signatures contre le projet",
+    "summary": "La presse rapporte 16 320 signatures à une pétition en septembre 2022 ; donnée historique.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x069"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x070",
+    "date": "2022-09-14",
+    "dateKind": "collecte",
+    "title": "Parc éolien au large d’Oléron : deux recours déposés",
+    "summary": "Recours gracieux de la mairie de Saint-Pierre-d’Oléron et de huit associations, sur pêche et avifaune. Issue non établie.",
+    "category": "Contentieux",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x070"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x072",
+    "date": "2022-09-07",
+    "dateKind": "collecte",
+    "title": "L’association « Les gardiens du large » réaffirme son opposition au projet éolien morbihannais",
+    "summary": "Les Gardiens du Large réaffirment leur opposition au parc et interpellent les parlementaires.",
+    "category": "Opposition",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x072"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x074",
+    "date": "2022-07-28",
+    "dateKind": "collecte",
+    "title": "Jimmy Pahun : Le parc éolien Bretagne Sud « c’est mon combat du moment » Réservé aux abonnés",
+    "summary": "Jimmy Pahun demande un éloignement maximal des côtes et une implantation équidistante des îles.",
+    "category": "Politique",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x074"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x076",
+    "date": "2022-07-14",
+    "dateKind": "collecte",
+    "title": "Les campagnes d’études en mer reprennent pour le projet d’éoliennes flottantes de Bretagne Sud",
+    "summary": "Reprise annoncée des campagnes d’études en mer.",
+    "category": "Avancement",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x076"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x078",
+    "date": "2022-03-29",
+    "dateKind": "collecte",
+    "title": "La zone de raccordement électrique du parc éolien flottant au sud de la Bretagne se précise",
+    "summary": "Précision de la zone de raccordement en Bretagne Sud.",
+    "category": "Raccordement",
+    "projects": [
+      "bs1",
+      "bs2"
+    ],
+    "sources": [
+      "x078"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x083",
+    "date": "2022-01-18",
+    "dateKind": "collecte",
+    "title": "Parc éolien de Groix-Belle-Ile : report de trois mois de la remise des offres",
+    "summary": "Report de trois mois de la remise des offres AO5.",
+    "category": "Avancement",
+    "projects": [
+      "bs1"
+    ],
+    "sources": [
+      "x083"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x085",
+    "date": "2021-10-03",
+    "dateKind": "collecte",
+    "title": "Parc éolien au large de l'île d'Oléron : \"J'aimerais comprendre pourquoi on fait des projets aussi monstrueux\"",
+    "summary": "Oppositions et interrogations lors du débat public historique Oléron.",
+    "category": "Opposition",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x085"
+    ],
+    "scope": "projet"
+  },
+  {
+    "id": "x086",
+    "date": "2021-09-29",
+    "dateKind": "collecte",
+    "title": "Éoliennes: sur l’île d’Oléron, un «non ferme et définitif» au parc offshore",
+    "summary": "Opposition exprimée par des pêcheurs oléronais en 2021.",
+    "category": "Opposition",
+    "projects": [
+      "ol1"
+    ],
+    "sources": [
+      "x086"
+    ],
+    "scope": "projet"
+  }
+]
